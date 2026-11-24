@@ -496,6 +496,11 @@ bool parse_options(int argc, char *argv[])
   if (options.coordinate.X() == kFloatMissing || options.coordinate.Y() == kFloatMissing)
     throw std::runtime_error("No simulation coordinate specified");
 
+  // A zero time step never reaches the end time, and 60*timestep must not overflow
+  // in the start time rounding. The limits are the same as in the trajectory plugin.
+  if (options.timestep < 1 || options.timestep > 24 * 60)
+    throw std::runtime_error("The time step must be 1-1440 minutes");
+
   if (!opt_starttime.empty())
     options.starttime = parse_starttime(opt_starttime);
 

@@ -1,5 +1,6 @@
 #!/bin/bash
 # Run qdtrajectory for each case in cases.txt and compare with the expected output
+# (standard output, or the error message for cases named error_*)
 
 DATA=/usr/share/smartmet/test/data/ecpainepinta/200809090714_ecmwf_skandinavia_painepinta240h.sqd
 
@@ -22,8 +23,22 @@ while IFS='|' read -r name args; do
     [[ -z "$name" || "$name" == \#* ]] && continue
     result=failures/$name
     printf "%-40s" "$name"
-    if ! $PROGRAM -q $DATA --templatedir $TEMPLATES $args > $result 2> $result.stderr; then
-        echo "FAIL (exit code $?)"
+    # timeout: a failing case must not hang the suite
+    timeout 30 $PROGRAM -q $DATA --templatedir $TEMPLATES $args > $result 2> $result.stderr
+    code=$?
+    if [[ "$name" == error_* ]]; then
+        # Cases named error_* must fail with exit code 1, the error message is the expected output
+        if [ $code -eq 1 ] && cmp -s output/$name $result.stderr; then
+            echo "OK"
+            rm -f $result $result.stderr
+            ok=$((ok+1))
+        else
+            echo "FAIL (exit code $code)"
+            diff output/$name $result.stderr | head -10
+            failed=$((failed+1))
+        fi
+    elif [ $code -ne 0 ]; then
+        echo "FAIL (exit code $code)"
         cat $result.stderr
         failed=$((failed+1))
     elif [ ! -f output/$name ]; then
