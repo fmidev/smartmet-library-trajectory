@@ -337,6 +337,11 @@ bool ReadWindValues(const std::shared_ptr<NFmiFastQueryInfo> &theInfo,
     }
     return true;
   }
+  // Outside the vertical range of the data: the values of the previous step must not be reused.
+  // MakeGroundAdjustment then either uses the ground values or ends the trajectory.
+  WS = kFloatMissing;
+  WD = kFloatMissing;
+  w = kFloatMissing;
   return status1 && status2;
 }
 

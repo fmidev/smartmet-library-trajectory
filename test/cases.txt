@@ -23,3 +23,4 @@ plume_pressure_bounce_xml | --lonlat 24.94,60.17 -t 200809091200 -H 2 -T 60 -P 9
 timestep_50_over_midnight | --lonlat 24.94,60.17 -t 200809091230 -H 24 -T 50 -P 850 -f debug
 timestep_50_over_midnight_backwards | --lonlat 24.94,60.17 -t 200809101230 -H 24 -T 50 -P 850 -b -f debug
 kml_one_point | --lonlat 0,0 -t 200809091200 -H 6 -T 60 -P 850 -f kml
+backwards_leaves_top | --lonlat 24.94,60.17 -t 200809101200 -H 12 -T 60 -P 301 -b -f xml
