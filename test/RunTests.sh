@@ -18,13 +18,14 @@ rm -f failures/*
 
 ok=0
 failed=0
-while IFS='|' read -r name args; do
+while IFS='|' read -r name args data; do
     name=$(echo $name)
+    data=$(echo $data)
     [[ -z "$name" || "$name" == \#* ]] && continue
     result=failures/$name
     printf "%-40s" "$name"
     # timeout: a failing case must not hang the suite
-    timeout 30 $PROGRAM -q $DATA --templatedir $TEMPLATES $args > $result 2> $result.stderr
+    timeout 30 $PROGRAM -q ${data:-$DATA} --templatedir $TEMPLATES $args > $result 2> $result.stderr
     code=$?
     if [[ "$name" == error_* ]]; then
         # Cases named error_* must fail with exit code 1, the error message is the expected output

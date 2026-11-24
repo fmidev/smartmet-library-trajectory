@@ -1620,10 +1620,11 @@ std::string NFmiSingleTrajector::ToXMLStr(int TimeStepInMinutes,
     str += ::Point2XML(latlon);
     // pitäisiköhän olla metodina paineen kirjailu. Ainakin sitten kun saadaan metrinen korkeus
     // mukaan
-    float P = itsPressures[i];
+    // a 2D trajectory (single level data) has no pressures or heights
+    float P = (i < itsPressures.size() ? itsPressures[i] : kFloatMissing);
     str += ::MakeValueStr(P, 2, "-999.0");
 
-    float zValue = itsHeightValues[i];
+    float zValue = (i < itsHeightValues.size() ? itsHeightValues[i] : kFloatMissing);
     str += " ";
     str += ::MakeValueStr(zValue, 2, "-999.0");  // HUOM! tähän tulee korkeus metreinä
     str += " ";

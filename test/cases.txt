@@ -1,4 +1,4 @@
-# name | qdtrajectory arguments (the data file is appended)
+# name | qdtrajectory arguments (the data file is appended) [| data file instead of the default]
 xml_helsinki_500 | --lonlat 24.94,60.17 -t 200809091200 -H 12 -T 60 -P 500 -f xml
 kml_helsinki_850 | --lonlat 24.94,60.17 -t 200809091200 -H 12 -T 60 -P 850 -f kml
 gpx_helsinki_850 | --lonlat 24.94,60.17 -t 200809091200 -H 12 -T 60 -P 850 -f gpx
@@ -12,3 +12,6 @@ plume_interval_xml | --lonlat 24.94,60.17 -t 200809091200 -H 6 -T 60 -P 850 -N 2
 isentropic_top | --lonlat 24.94,60.17 -t 200809101200 -H 48 -T 60 -P 305 -i -f xml
 error_timestep_zero | --lonlat 24.94,60.17 -t 200809091200 -H 12 -T 0 -P 850 -f xml
 error_timestep_huge | --lonlat 24.94,60.17 -t 200809091200 -H 12 -T 1073741824 -P 850 -f xml
+# data/one_level_850.sqd: qdcrop -l 850 -p WindSpeedMS,WindDirection,VerticalVelocityMMS,GeopHeight -t 3,15 -d 4x4
+one_level_xml | --lonlat 24.94,60.17 -t 200809090600 -H 6 -T 60 -P 850 -f xml | data/one_level_850.sqd
+one_level_debug | --lonlat 24.94,60.17 -t 200809090600 -H 6 -T 60 -P 850 -f debug | data/one_level_850.sqd
