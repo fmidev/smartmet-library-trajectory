@@ -726,7 +726,7 @@ double CalcNewPressureLevelIsentropically(const std::shared_ptr<NFmiFastQueryInf
     return kFloatMissing;
   theInfo->ParamIndex(theTpotParamIndex);
   auto levelIndex1 = static_cast<unsigned long>(theStartPSearchIndex);
-  bool isPIndexInBetween = theInfo->SizeLevels() >= levelIndex1 + 1;
+  bool isPIndexInBetween = theInfo->SizeLevels() > levelIndex1 + 1;
   levelIndex1 = isPIndexInBetween ? levelIndex1 : levelIndex1 - 1;
   unsigned long levelIndex2 = isPIndexInBetween ? levelIndex1 + 1 : levelIndex1;
   double value1 = theInfo->FastPressureLevelValue(xInd, yInd, tInd, levelIndex1);
@@ -748,6 +748,9 @@ double CalcNewPressureLevelIsentropically(const std::shared_ptr<NFmiFastQueryInf
     double startValue = value1;
     for (bool more = true; more; more = levelIndex2 > 0 && levelIndex2 < theInfo->SizeLevels() - 1)
     {
+      // the search must not leave the levels of the data
+      if (firstDirectionUp ? (levelIndex2 + 1 >= theInfo->SizeLevels()) : (levelIndex2 == 0))
+        break;
       value1 = value2;
       P1 = P2;
       levelIndex2 = (firstDirectionUp) ? levelIndex2 + 1 : levelIndex2 - 1;
@@ -767,6 +770,8 @@ double CalcNewPressureLevelIsentropically(const std::shared_ptr<NFmiFastQueryInf
     value2 = startValue;
     for (bool more = true; more; more = levelIndex2 > 0 && levelIndex2 < theInfo->SizeLevels() - 1)
     {
+      if (firstDirectionUp ? (levelIndex2 == 0) : (levelIndex2 + 1 >= theInfo->SizeLevels()))
+        break;
       value1 = value2;
       P1 = P2;
       levelIndex2 = (firstDirectionUp) ? levelIndex2 - 1

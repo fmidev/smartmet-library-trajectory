@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<trajectories producer="ECMWF level" direction="1" lon="24.94" lat="60.17" pressure="305">
+<trajectory index="0" name="Main trajectory">
+<point time="20080910T120000" lon="24.94" lat="60.17" pressure="305" height="9234.5"/>
+<point time="20080910T130000" lon="24.1515" lat="59.9787" pressure="305.6" height="9220.2"/>
+<point time="20080910T140000" lon="23.3668" lat="59.7829" pressure="308" height="9165.2"/>
+<point time="20080910T150000" lon="22.6009" lat="59.6467" pressure="312.1" height="9071.9"/>
+<point time="20080910T160000" lon="21.8627" lat="59.5786" pressure="313.3" height="9045.6"/>
+<point time="20080910T170000" lon="21.1258" lat="59.5296" pressure="314.4" height="9019"/>
+<point time="20080910T180000" lon="20.3589" lat="59.5439" pressure="315.3" height="8997.1"/>
+<point time="20080910T190000" lon="19.5704" lat="59.6409" pressure="314.1" height="9021.2"/>
+<point time="20080910T200000" lon="18.7587" lat="59.7887" pressure="310.2" height="9108.1"/>
+<point time="20080910T210000" lon="17.915" lat="60.0088" pressure="306.2" height="9199.7"/>
+<point time="20080910T220000" lon="17.0739" lat="60.3225" pressure="307.9" height="9161.4"/>
+<point time="20080910T230000" lon="16.2784" lat="60.6438" pressure="309.6" height="9125"/>
+<point time="20080911T000000" lon="15.5288" lat="60.9697" pressure="312.3" height="9065.4"/>
+<point time="20080911T010000" lon="14.9216" lat="61.3302" pressure="315.5" height="8998.2"/>
+<point time="20080911T020000" lon="14.4934" lat="61.7075" pressure="317" height="8966.2"/>
+<point time="20080911T030000" lon="14.1783" lat="62.0914" pressure="317.1" height="8967.4"/>
+<point time="20080911T040000" lon="14.004" lat="62.4864" pressure="316.3" height="8987.9"/>
+<point time="20080911T050000" lon="13.8401" lat="62.8821" pressure="314.6" height="9029.2"/>
+<point time="20080911T060000" lon="13.6864" lat="63.2854" pressure="311.3" height="9106.7"/>
+<point time="20080911T070000" lon="13.5423" lat="63.6935" pressure="311.5" height="9103.7"/>
+<point time="20080911T080000" lon="13.4871" lat="64.1193" pressure="311.7" height="9101"/>
+<point time="20080911T090000" lon="13.5657" lat="64.5571" pressure="310.5" height="9130.1"/>
+<point time="20080911T100000" lon="13.7453" lat="65.004" pressure="307.6" height="9201.3"/>
+<point time="20080911T110000" lon="14.0438" lat="65.4019" pressure="304.8" height="9267.5"/>
+<point time="20080911T120000" lon="14.4057" lat="65.7583" pressure="302.7" height="9320.1"/>
+<point time="20080911T130000" lon="14.8717" lat="66.0918" pressure="301.2" height="9359.1"/>
+</trajectory>
+</trajectories>
