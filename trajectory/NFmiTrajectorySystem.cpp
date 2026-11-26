@@ -146,7 +146,7 @@ double CalcRandStartPressureLevel(double theStartPressureLevel,
   double value = theStartPressureLevel + rangeRandValue;
   value = std::max<double>(value, 1);
   if (value > theMaxPressureLevel)  // ei leikata max-rajaan, vaan 'pompautetaan' takaisin hieman
-    value = value + (theMaxPressureLevel - value);
+    value = std::max<double>(theMaxPressureLevel - (value - theMaxPressureLevel), 1);
   return value;
 }
 }  // namespace

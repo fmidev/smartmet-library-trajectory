@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<trajectories producer="ECMWF level" direction="1" lon="24.94" lat="60.17" pressure="980" disturbance="25" range="50">
+<trajectory index="0" name="Main trajectory">
+<point time="20080909T120000" lon="24.94" lat="60.17" pressure="980" height="298.5"/>
+<point time="20080909T130000" lon="24.0992" lat="60.0944" pressure="979.7" height="300"/>
+<point time="20080909T140000" lon="23.254" lat="59.9652" pressure="980.4" height="293.5"/>
+</trajectory>
+<trajectory index="1" name="Plume 1">
+<point time="20080909T120000" lon="24.94" lat="60.17" pressure="986" height="248.2"/>
+<point time="20080909T130000" lon="24.1572" lat="60.2148" pressure="985.1" height="257.3"/>
+<point time="20080909T140000" lon="23.4268" lat="59.9811" pressure="985.2" height="253"/>
+</trajectory>
+<trajectory index="2" name="Plume 2">
+<point time="20080909T120000" lon="24.94" lat="60.17" pressure="993.2" height="188"/>
+<point time="20080909T130000" lon="24.2326" lat="60.1264" pressure="991.9" height="198.6"/>
+<point time="20080909T140000" lon="23.4679" lat="59.952" pressure="991.9" height="195.9"/>
+</trajectory>
+<trajectory index="3" name="Plume 3">
+<point time="20080909T120000" lon="24.94" lat="60.17" pressure="974.8" height="342.7"/>
+<point time="20080909T130000" lon="23.8821" lat="60.1494" pressure="974.9" height="341.9"/>
+<point time="20080909T140000" lon="23.1952" lat="60.0873" pressure="975.5" height="338.4"/>
+</trajectory>
+<trajectory index="4" name="Plume 4">
+<point time="20080909T120000" lon="24.94" lat="60.17" pressure="954.3" height="518.5"/>
+<point time="20080909T130000" lon="24.1605" lat="60.2246" pressure="955.7" height="508.3"/>
+<point time="20080909T140000" lon="23.4554" lat="59.9835" pressure="956" height="502.4"/>
+</trajectory>
+<trajectory index="5" name="Plume 5">
+<point time="20080909T120000" lon="24.94" lat="60.17" pressure="970.1" height="382.5"/>
+<point time="20080909T130000" lon="24.1815" lat="60.1077" pressure="970.6" height="377.3"/>
+<point time="20080909T140000" lon="23.3187" lat="59.8838" pressure="971.4" height="367"/>
+</trajectory>
+<trajectory index="6" name="Plume 6">
+<point time="20080909T120000" lon="24.94" lat="60.17" pressure="982.4" height="278"/>
+<point time="20080909T130000" lon="24.1361" lat="60.2985" pressure="982" height="285.5"/>
+<point time="20080909T140000" lon="23.4132" lat="60.2257" pressure="981.9" height="287.4"/>
+</trajectory>
+<trajectory index="7" name="Plume 7">
+<point time="20080909T120000" lon="24.94" lat="60.17" pressure="970" height="383.2"/>
+<point time="20080909T130000" lon="23.9577" lat="59.9608" pressure="970.4" height="374.8"/>
+<point time="20080909T140000" lon="22.7949" lat="60.0522" pressure="971.1" height="375.6"/>
+</trajectory>
+<trajectory index="8" name="Plume 8">
+<point time="20080909T120000" lon="24.94" lat="60.17" pressure="975.1" height="340.3"/>
+<point time="20080909T130000" lon="24.2141" lat="59.9186" pressure="975.1" height="334.1"/>
+<point time="20080909T140000" lon="23.1186" lat="60.0038" pressure="975.6" height="335.2"/>
+</trajectory>
+<trajectory index="9" name="Plume 9">
+<point time="20080909T120000" lon="24.94" lat="60.17" pressure="936.4" height="675"/>
+<point time="20080909T130000" lon="24.1722" lat="60.0857" pressure="938.8" height="652.3"/>
+<point time="20080909T140000" lon="23.2374" lat="60.2182" pressure="940.9" height="639.3"/>
+</trajectory>
+<trajectory index="10" name="Plume 10">
+<point time="20080909T120000" lon="24.94" lat="60.17" pressure="984.9" height="257.2"/>
+<point time="20080909T130000" lon="24.2094" lat="60.1198" pressure="984.3" height="262.2"/>
+<point time="20080909T140000" lon="23.2982" lat="59.9937" pressure="984.6" height="258.9"/>
+</trajectory>
+<trajectory index="11" name="Plume 11">
+<point time="20080909T120000" lon="24.94" lat="60.17" pressure="983.2" height="271.9"/>
+<point time="20080909T130000" lon="24.3111" lat="60.0927" pressure="982.5" height="276.6"/>
+<point time="20080909T140000" lon="23.2348" lat="60.0691" pressure="982.7" height="277.4"/>
+</trajectory>
+<trajectory index="12" name="Plume 12">
+<point time="20080909T120000" lon="24.94" lat="60.17" pressure="996.1" height="163.3"/>
+<point time="20080909T130000" lon="24.1418" lat="60.0331" pressure="994.5" height="174.6"/>
+<point time="20080909T140000" lon="23.471" lat="59.8909" pressure="994.9" height="169.2"/>
+</trajectory>
+<trajectory index="13" name="Plume 13">
+<point time="20080909T120000" lon="24.94" lat="60.17" pressure="987.1" height="238.9"/>
+<point time="20080909T130000" lon="24.2634" lat="60.0031" pressure="986.1" height="244.2"/>
+<point time="20080909T140000" lon="23.3941" lat="59.9615" pressure="986.4" height="242.3"/>
+</trajectory>
+<trajectory index="14" name="Plume 14">
+<point time="20080909T120000" lon="24.94" lat="60.17" pressure="988.9" height="224"/>
+<point time="20080909T130000" lon="24.0709" lat="60.2539" pressure="987.9" height="234.7"/>
+<point time="20080909T140000" lon="23.3255" lat="60.1122" pressure="988.2" height="232.5"/>
+</trajectory>
+<trajectory index="15" name="Plume 15">
+<point time="20080909T120000" lon="24.94" lat="60.17" pressure="998.4" height="144.4"/>
+<point time="20080909T130000" lon="24.0178" lat="60.0771" pressure="997" height="155"/>
+<point time="20080909T140000" lon="23.0287" lat="60.1197" pressure="997.5" height="155.5"/>
+</trajectory>
+<trajectory index="16" name="Plume 16">
+<point time="20080909T120000" lon="24.94" lat="60.17" pressure="981.9" height="282.5"/>
+<point time="20080909T130000" lon="24.0621" lat="60.0584" pressure="981.4" height="284.6"/>
+<point time="20080909T140000" lon="23.2485" lat="60.0508" pressure="982.2" height="281"/>
+</trajectory>
+<trajectory index="17" name="Plume 17">
+<point time="20080909T120000" lon="24.94" lat="60.17" pressure="974.7" height="343.4"/>
+<point time="20080909T130000" lon="24.2779" lat="59.9893" pressure="974.8" height="339.1"/>
+<point time="20080909T140000" lon="23.3157" lat="59.8133" pressure="975.3" height="332"/>
+</trajectory>
+<trajectory index="18" name="Plume 18">
+<point time="20080909T120000" lon="24.94" lat="60.17" pressure="979.3" height="304.3"/>
+<point time="20080909T130000" lon="24.3604" lat="59.987" pressure="979.1" height="303"/>
+<point time="20080909T140000" lon="23.2749" lat="60.1224" pressure="979.4" height="306.1"/>
+</trajectory>
+<trajectory index="19" name="Plume 19">
+<point time="20080909T120000" lon="24.94" lat="60.17" pressure="998.4" height="144.2"/>
+<point time="20080909T130000" lon="24.2061" lat="60.1989" pressure="996.9" height="158.9"/>
+<point time="20080909T140000" lon="23.6927" lat="60.0433" pressure="996.8" height="158.7"/>
+</trajectory>
+<trajectory index="20" name="Plume 20">
+<point time="20080909T120000" lon="24.94" lat="60.17" pressure="954.4" height="517.2"/>
+<point time="20080909T130000" lon="24.1481" lat="60.1957" pressure="955.8" height="506.7"/>
+<point time="20080909T140000" lon="23.2585" lat="59.9088" pressure="956.4" height="496.8"/>
+</trajectory>
+</trajectories>
