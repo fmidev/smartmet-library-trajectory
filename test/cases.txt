@@ -17,3 +17,6 @@ one_level_xml | --lonlat 24.94,60.17 -t 200809090600 -H 6 -T 60 -P 850 -f xml | 
 one_level_debug | --lonlat 24.94,60.17 -t 200809090600 -H 6 -T 60 -P 850 -f debug | data/one_level_850.sqd
 one_level_backwards_debug | --lonlat 24.94,60.17 -t 200809091200 -H 6 -T 60 -P 850 -b -f debug | data/one_level_850.sqd
 plume_pressure_bounce_xml | --lonlat 24.94,60.17 -t 200809091200 -H 2 -T 60 -P 980 -N 20 --pressure-range 50 -f xml
+# A time step that does not divide 24 hours: every step is 50 minutes also over midnight
+timestep_50_over_midnight | --lonlat 24.94,60.17 -t 200809091230 -H 24 -T 50 -P 850 -f debug
+timestep_50_over_midnight_backwards | --lonlat 24.94,60.17 -t 200809101230 -H 24 -T 50 -P 850 -b -f debug

@@ -340,13 +340,12 @@ bool ReadWindValues(const std::shared_ptr<NFmiFastQueryInfo> &theInfo,
   return status1 && status2;
 }
 
-// Step the time forward or backward by one time step
-void StepTime(NFmiMetTime &theTime, bool forwardDir)
+// Step the time forward or backward by one time step. NextMetTime and PreviousMetTime are not
+// used, since they go to the next multiple of the time step counted from midnight: a step
+// that does not divide 24 hours would be cut short at every midnight.
+void StepTime(NFmiMetTime &theTime, bool forwardDir, int theTimeStepInMinutes)
 {
-  if (forwardDir)
-    theTime.NextMetTime();
-  else
-    theTime.PreviousMetTime();
+  theTime.ChangeByMinutes(forwardDir ? theTimeStepInMinutes : -theTimeStepInMinutes);
 }
 
 // Test whether the simulation end time has not yet been reached
@@ -397,7 +396,7 @@ void NFmiTrajectorySystem::CalculateSingleTrajectory(
     double WDdiff = 0;
     int index = 0;
     for (; ::IsBeforeEndTime(currentTime, endTime, forwardDir);
-         forwardDir ? currentTime.NextMetTime() : currentTime.PreviousMetTime())
+         ::StepTime(currentTime, forwardDir, theTimeStepInMinutes))
     {
       theInfo->Param(kFmiWindSpeedMS);
       WS = theInfo->InterpolatedValue(currentLoc.GetLocation(), currentTime);
@@ -967,7 +966,8 @@ void NFmiTrajectorySystem::CalculateSingle3DTrajectory(
         WS, WD, w, theRandStep, index, theRandFactor, theTrajector);
     nextLoc = ::CalcNewLocation(currentLoc, WS, WD, theTimeStepInMinutes, forwardDir);
 
-    ::StepTime(currentTime, forwardDir);  // isentrooppi laskuja varten pit‰‰ laskea seuraava aika
+    // isentrooppi laskuja varten pit‰‰ laskea seuraava aika
+    ::StepTime(currentTime, forwardDir, theTimeStepInMinutes);
     if (fIsentropic)
       nextPressure = ::CalcNewPressureLevelIsentropically(theInfo,
                                                           nextLoc,

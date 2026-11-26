@@ -1,0 +1,37 @@
+<producer>
+ECMWF level
+</producer>
+<trajectory direction="-1">
+<points>
+<point> <time> 200809101230 </time> <location type="4">  60.17 24.94 850 1508.28 </location> </point>
+<point> <time> 200809101140 </time> <location type="4">  60.15 25.5 850.77 1500.33 </location> </point>
+<point> <time> 200809101050 </time> <location type="4">  60.13 26.06 851.47 1491.45 </location> </point>
+<point> <time> 200809101000 </time> <location type="4">  60.1 26.63 852.18 1482.41 </location> </point>
+<point> <time> 200809100910 </time> <location type="4">  60.05 27.21 853.11 1471.13 </location> </point>
+<point> <time> 200809100820 </time> <location type="4">  60.01 27.83 853.72 1462.34 </location> </point>
+<point> <time> 200809100730 </time> <location type="4">  59.99 28.47 852.61 1470.28 </location> </point>
+<point> <time> 200809100640 </time> <location type="4">  59.99 29.12 848.54 1506.89 </location> </point>
+<point> <time> 200809100550 </time> <location type="4">  59.99 29.79 841.27 1574.73 </location> </point>
+<point> <time> 200809100500 </time> <location type="4">  60 30.45 838.21 1603.77 </location> </point>
+<point> <time> 200809100410 </time> <location type="4">  60.01 31.06 839.06 1595.57 </location> </point>
+<point> <time> 200809100320 </time> <location type="4">  60.04 31.62 840.35 1583.38 </location> </point>
+<point> <time> 200809100230 </time> <location type="4">  60.05 32.17 839.26 1594.06 </location> </point>
+<point> <time> 200809100140 </time> <location type="4">  60.07 32.68 837.24 1613.69 </location> </point>
+<point> <time> 200809100050 </time> <location type="4">  60.09 33.14 836.1 1624.77 </location> </point>
+<point> <time> 200809100000 </time> <location type="4">  60.11 33.57 835.89 1627.12 </location> </point>
+<point> <time> 200809092310 </time> <location type="4">  60.14 33.99 835.39 1631.69 </location> </point>
+<point> <time> 200809092220 </time> <location type="4">  60.16 34.43 834.53 1639.57 </location> </point>
+<point> <time> 200809092130 </time> <location type="4">  60.19 34.89 833.14 1652.58 </location> </point>
+<point> <time> 200809092040 </time> <location type="4">  60.23 35.35 831.54 1668.25 </location> </point>
+<point> <time> 200809091950 </time> <location type="4">  60.3 35.79 830.26 1681.53 </location> </point>
+<point> <time> 200809091900 </time> <location type="4">  60.37 36.21 828.85 1696.07 </location> </point>
+<point> <time> 200809091810 </time> <location type="4">  60.46 36.64 827.33 1711.49 </location> </point>
+<point> <time> 200809091720 </time> <location type="4">  60.56 37.06 826.07 1722.86 </location> </point>
+<point> <time> 200809091630 </time> <location type="4">  60.7 37.44 824.02 1741.54 </location> </point>
+<point> <time> 200809091540 </time> <location type="4">  60.85 37.78 820.9 1771.05 </location> </point>
+<point> <time> 200809091450 </time> <location type="4">  61.02 38.07 816.07 1817.59 </location> </point>
+<point> <time> 200809091400 </time> <location type="4">  61.22 38.32 809.31 1882.2 </location> </point>
+<point> <time> 200809091310 </time> <location type="4">  61.41 38.5 802.16 1950.95 </location> </point>
+<point> <time> 200809091220 </time> <location type="4">  61.59 38.64 795.98 2010.44 </location> </point>
+</points>
+</trajectory>
