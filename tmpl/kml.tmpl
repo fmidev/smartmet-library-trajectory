@@ -18,7 +18,7 @@
 <end><TMPL_var endtime></end>
 </TimeSpan>
 <coordinates><TMPL_foreach trajectory.points as point>
-<TMPL_var longitude>,<TMPL_var latitude>,<TMPL_var height></TMPL_foreach>
+<TMPL_var longitude>,<TMPL_var latitude><TMPL_if hasheight>,<TMPL_var height></TMPL_if></TMPL_foreach>
 </coordinates>
 </LineString>
 </Placemark></TMPL_foreach>

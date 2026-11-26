@@ -24,3 +24,9 @@ timestep_50_over_midnight | --lonlat 24.94,60.17 -t 200809091230 -H 24 -T 50 -P 
 timestep_50_over_midnight_backwards | --lonlat 24.94,60.17 -t 200809101230 -H 24 -T 50 -P 850 -b -f debug
 kml_one_point | --lonlat 0,0 -t 200809091200 -H 6 -T 60 -P 850 -f kml
 backwards_leaves_top | --lonlat 24.94,60.17 -t 200809101200 -H 12 -T 60 -P 301 -b -f xml
+# Missing pressures and heights (single level data) are left out in every format, not printed as 32700
+one_level_kml | --lonlat 24.94,60.17 -t 200809090600 -H 2 -T 60 -P 850 -f kml | data/one_level_850.sqd
+one_level_kmlx | --lonlat 24.94,60.17 -t 200809090600 -H 2 -T 60 -P 850 -f kmlx | data/one_level_850.sqd
+one_level_gpx | --lonlat 24.94,60.17 -t 200809090600 -H 2 -T 60 -P 850 -f gpx | data/one_level_850.sqd
+one_level_kmz | --lonlat 24.94,60.17 -t 200809090600 -H 2 -T 60 -P 850 -f kmz | data/one_level_850.sqd
+one_level_kmzx | --lonlat 24.94,60.17 -t 200809090600 -H 2 -T 60 -P 850 -f kmzx | data/one_level_850.sqd

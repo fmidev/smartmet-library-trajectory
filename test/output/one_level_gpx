@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.0">
+<name>Trajectory simulation with ECMWF level</name>
+<wpt lat="60.17" lon="24.94">
+<name>Simulation start point</name>
+</wpt>
+<trk>
+<name>Main trajectory</name>
+<number>1</number>
+<trkseg>
+<trkpt lat="60.17" lon="24.94"><time>2008-09-09T06:00:00</time></trkpt>
+<trkpt lat="60.2682" lon="24.1248"><time>2008-09-09T07:00:00</time></trkpt>
+<trkpt lat="60.3846" lon="23.2911"><time>2008-09-09T08:00:00</time></trkpt>
+</trkseg>
+</trk>
+</gpx>

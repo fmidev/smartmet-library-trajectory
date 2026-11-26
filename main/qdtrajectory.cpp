@@ -687,11 +687,16 @@ void hash_trajector(CTPP::CDT &hash, int index, const NFmiSingleTrajector &traje
     group["longitude"] = std::round(10000 * points[i].X()) / 10000;
     group["latitude"] = std::round(10000 * points[i].Y()) / 10000;
     // A trajectory calculated from single level data is two dimensional: it has no
-    // pressures or heights, and the values are printed as missing.
+    // pressures or heights. Missing values are not set, the templates test haspressure and
+    // hasheight and leave the value out (kFloatMissing would be printed as 32700)
     float pressure = (i < pressures.size() ? pressures[i] : kFloatMissing);
     float height = (i < heights.size() ? heights[i] : kFloatMissing);
-    group["pressure"] = std::round(static_cast<double>(10 * pressure)) / 10;
-    group["height"] = std::round(static_cast<double>(10 * height)) / 10;
+    group["haspressure"] = (pressure != kFloatMissing ? 1 : 0);
+    group["hasheight"] = (height != kFloatMissing ? 1 : 0);
+    if (pressure != kFloatMissing)
+      group["pressure"] = std::round(static_cast<double>(10 * pressure)) / 10;
+    if (height != kFloatMissing)
+      group["height"] = std::round(static_cast<double>(10 * height)) / 10;
 
     t.ChangeByMinutes(timestep);
   }

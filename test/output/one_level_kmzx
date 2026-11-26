@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+<Document>
+<name>Trajectory simulation with ECMWF level</name>
+<Schema id="trajectoryschema">
+<gx:SimpleArrayField name="pressure" type="float">
+<displayName>Pressure</displayName>
+</gx:SimpleArrayField>
+</Schema>
+<Placemark>
+<name>Simulation start point</name>
+<Point>
+<coordinates>24.94,60.17</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Main trajectory</name>
+<gx:Track>
+<when>2008-09-09T06:00:00</when>
+<when>2008-09-09T07:00:00</when>
+<when>2008-09-09T08:00:00</when>
+<gx:coord>24.94 60.17</gx:coord>
+<gx:coord>24.1248 60.2682</gx:coord>
+<gx:coord>23.2911 60.3846</gx:coord>
+<ExtendedData>
+<SchemaData schemaUrl="#trajectoryschema">
+<gx:SimpleArrayData name="pressure">
+<gx:value></gx:value>
+<gx:value></gx:value>
+<gx:value></gx:value>
+</gx:SimpleArrayData>
+</SchemaData>
+</ExtendedData>
+</gx:Track>
+</Placemark>
+</Document>
+</kml>

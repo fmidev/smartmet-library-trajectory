@@ -27,6 +27,10 @@ while IFS='|' read -r name args data; do
     # timeout: a failing case must not hang the suite
     timeout 30 $PROGRAM -q ${data:-$DATA} --templatedir $TEMPLATES $args > $result 2> $result.stderr
     code=$?
+    # kmz and kmzx are gzipped, compare the uncompressed output
+    if [[ "$name" == *kmz* && $code -eq 0 ]]; then
+        gzip -dc < $result > $result.kml && mv $result.kml $result
+    fi
     if [[ "$name" == error_* ]]; then
         # Cases named error_* must fail with exit code 1, the error message is the expected output
         if [ $code -eq 1 ] && cmp -s output/$name $result.stderr; then
