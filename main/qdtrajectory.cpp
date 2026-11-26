@@ -670,10 +670,10 @@ void hash_trajector(CTPP::CDT &hash, int index, const NFmiSingleTrajector &traje
 
     Fmi::DateTime pt = t;
 
-    // Track start and end times
+    // Track start and end times (a single point is both)
     if (i == 0)
       hash["starttime"] = xmlformatter->format(pt);
-    else if (i == points.size() - 1)
+    if (i == points.size() - 1)
       hash["endtime"] = xmlformatter->format(pt);
 
     group["timestamp"] = stampformatter->format(pt);
