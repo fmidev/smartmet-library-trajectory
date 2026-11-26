@@ -8,6 +8,5 @@
 <point time="20080909T100000" lon="21.7299" lat="60.4244" pressure="32700" height="32700"/>
 <point time="20080909T110000" lon="21.0345" lat="60.3772" pressure="32700" height="32700"/>
 <point time="20080909T120000" lon="20.3783" lat="60.2822" pressure="32700" height="32700"/>
-<point time="20080909T130000" lon="19.814" lat="60.1308" pressure="32700" height="32700"/>
 </trajectory>
 </trajectories>

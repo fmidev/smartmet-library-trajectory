@@ -1,0 +1,14 @@
+<producer>
+ECMWF level
+</producer>
+<trajectory direction="-1">
+<points>
+<point> <time> 200809091200 </time> <location type="4">  60.17 24.94 -999.0 -999.0 </location> </point>
+<point> <time> 200809091100 </time> <location type="4">  60.05 25.66 -999.0 -999.0 </location> </point>
+<point> <time> 200809091000 </time> <location type="4">  59.92 26.41 -999.0 -999.0 </location> </point>
+<point> <time> 200809090900 </time> <location type="4">  59.78 27.17 -999.0 -999.0 </location> </point>
+<point> <time> 200809090800 </time> <location type="4">  59.63 27.93 -999.0 -999.0 </location> </point>
+<point> <time> 200809090700 </time> <location type="4">  59.51 28.67 -999.0 -999.0 </location> </point>
+<point> <time> 200809090600 </time> <location type="4">  59.42 29.36 -999.0 -999.0 </location> </point>
+</points>
+</trajectory>

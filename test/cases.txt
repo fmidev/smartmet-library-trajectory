@@ -15,3 +15,4 @@ error_timestep_huge | --lonlat 24.94,60.17 -t 200809091200 -H 12 -T 1073741824 -
 # data/one_level_850.sqd: qdcrop -l 850 -p WindSpeedMS,WindDirection,VerticalVelocityMMS,GeopHeight -t 3,15 -d 4x4
 one_level_xml | --lonlat 24.94,60.17 -t 200809090600 -H 6 -T 60 -P 850 -f xml | data/one_level_850.sqd
 one_level_debug | --lonlat 24.94,60.17 -t 200809090600 -H 6 -T 60 -P 850 -f debug | data/one_level_850.sqd
+one_level_backwards_debug | --lonlat 24.94,60.17 -t 200809091200 -H 6 -T 60 -P 850 -b -f debug | data/one_level_850.sqd

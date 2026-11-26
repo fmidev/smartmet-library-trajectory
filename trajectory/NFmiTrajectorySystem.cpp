@@ -396,7 +396,7 @@ void NFmiTrajectorySystem::CalculateSingleTrajectory(
     double WD = kFloatMissing;
     double WDdiff = 0;
     int index = 0;
-    for (; forwardDir ? (currentTime <= endTime) : (currentTime >= endTime);
+    for (; ::IsBeforeEndTime(currentTime, endTime, forwardDir);
          forwardDir ? currentTime.NextMetTime() : currentTime.PreviousMetTime())
     {
       theInfo->Param(kFmiWindSpeedMS);

@@ -10,6 +10,5 @@ ECMWF level
 <point> <time> 200809091000 </time> <location type="4">  60.42 21.73 -999.0 -999.0 </location> </point>
 <point> <time> 200809091100 </time> <location type="4">  60.38 21.03 -999.0 -999.0 </location> </point>
 <point> <time> 200809091200 </time> <location type="4">  60.28 20.38 -999.0 -999.0 </location> </point>
-<point> <time> 200809091300 </time> <location type="4">  60.13 19.81 -999.0 -999.0 </location> </point>
 </points>
 </trajectory>
