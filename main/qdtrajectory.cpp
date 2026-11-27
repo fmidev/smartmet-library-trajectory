@@ -17,6 +17,7 @@
 #include <macgyver/TimeParser.h>
 #include <newbase/NFmiFastQueryInfo.h>
 #include <newbase/NFmiGlobals.h>
+#include <newbase/NFmiGrid.h>
 #include <newbase/NFmiLevel.h>
 #include <newbase/NFmiLevelType.h>
 #include <newbase/NFmiMetTime.h>
@@ -537,6 +538,41 @@ float maximum_value_vertically(NFmiFastQueryInfo &theQ,
  */
 // ----------------------------------------------------------------------
 
+// ----------------------------------------------------------------------
+/*!
+ * \brief Verify the data has what the simulation needs at its start
+ *
+ * Without these the simulation would produce an empty or a one point product.
+ */
+// ----------------------------------------------------------------------
+
+void check_simulation_start(NFmiFastQueryInfo &theInfo, const NFmiTrajectory &theTrajectory)
+{
+  if (!theInfo.Param(kFmiWindSpeedMS) || !theInfo.Param(kFmiWindDirection))
+    throw std::runtime_error("The data has no wind speed and direction");
+
+  if (theInfo.SizeLevels() > 1 && !theInfo.Param(kFmiVelocityPotential) &&
+      !theInfo.Param(kFmiVerticalVelocityMMS))
+    throw std::runtime_error("The data has no vertical velocity");
+
+  if (theTrajectory.Isentropic() && !theInfo.Param(kFmiPotentialTemperature))
+    throw std::runtime_error("Isentropic trajectories need potential temperature in the data");
+
+  const NFmiPoint &latlon = theTrajectory.LatLon();
+  if (!theInfo.IsGrid() || !theInfo.Grid()->IsInside(latlon))
+  {
+    std::ostringstream msg;
+    msg << "The simulation start " << latlon.X() << "," << latlon.Y()
+        << " is outside the data area";
+    throw std::runtime_error(msg.str());
+  }
+
+  if (!theInfo.IsInside(theTrajectory.Time()))
+    throw std::runtime_error("The simulation start time " +
+                             std::string(theTrajectory.Time().ToStr(kYYYYMMDDHHMM).CharPtr()) +
+                             " is outside the data times");
+}
+
 std::shared_ptr<NFmiTrajectory> calculate_trajectory(
     std::shared_ptr<NFmiFastQueryInfo> &theInfo)
 {
@@ -619,6 +655,8 @@ std::shared_ptr<NFmiTrajectory> calculate_trajectory(
       trajectory->StartPressureLevelRange((p1 - p2) / 2);
     }
   }
+
+  check_simulation_start(*theInfo, *trajectory);
 
   NFmiTrajectorySystem::CalculateTrajectory(trajectory, theInfo);
 

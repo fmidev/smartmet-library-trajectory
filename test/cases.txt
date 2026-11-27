@@ -22,8 +22,16 @@ plume_pressure_bounce_xml | --lonlat 24.94,60.17 -t 200809091200 -H 2 -T 60 -P 9
 # A time step that does not divide 24 hours: every step is 50 minutes also over midnight
 timestep_50_over_midnight | --lonlat 24.94,60.17 -t 200809091230 -H 24 -T 50 -P 850 -f debug
 timestep_50_over_midnight_backwards | --lonlat 24.94,60.17 -t 200809101230 -H 24 -T 50 -P 850 -b -f debug
-kml_one_point | --lonlat 0,0 -t 200809091200 -H 6 -T 60 -P 850 -f kml
+kml_one_point | --lonlat 24.94,60.17 -t 200809091200 -H 6 -T 60 -P 300 -f kml
 backwards_leaves_top | --lonlat 24.94,60.17 -t 200809101200 -H 12 -T 60 -P 301 -b -f xml
+# A start outside the data or data without the needed parameters is an error
+error_start_outside_area | --lonlat 0,0 -t 200809091200 -H 6 -T 60 -P 850 -f kml
+error_start_outside_time | --lonlat 24.94,60.17 -t 200801011200 -H 6 -T 60 -P 850 -f xml
+# data/no_*.sqd: qdcrop -l 850,700 -p <all but the missing one of WindSpeedMS,WindDirection,VerticalVelocityMMS,GeopHeight,PotentialTemperature> -t 3,15 -d 4x4
+error_no_wind | --lonlat 24.94,60.17 -t 200809091200 -H 6 -T 60 -P 850 -f xml | data/no_wind.sqd
+error_no_vertical_velocity | --lonlat 24.94,60.17 -t 200809091200 -H 6 -T 60 -P 850 -f xml | data/no_vertical_velocity.sqd
+error_isentropic_no_theta | --lonlat 24.94,60.17 -t 200809091200 -H 6 -T 60 -P 850 -i -f xml | data/no_theta.sqd
+no_theta_xml | --lonlat 24.94,60.17 -t 200809091200 -H 2 -T 60 -P 850 -f xml | data/no_theta.sqd
 # Missing pressures and heights (single level data) are left out in every format, not printed as 32700
 one_level_kml | --lonlat 24.94,60.17 -t 200809090600 -H 2 -T 60 -P 850 -f kml | data/one_level_850.sqd
 one_level_kmlx | --lonlat 24.94,60.17 -t 200809090600 -H 2 -T 60 -P 850 -f kmlx | data/one_level_850.sqd
