@@ -931,6 +931,10 @@ void NFmiTrajectorySystem::CalculateSingle3DTrajectory(
                                heightValue);
     }
     bool status3 = theInfo->GetLevelIndex(currentLatLon, currentTime, currentPressure, pInd);
+    // The trajectory ends on the top level of descending pressure level data
+    if (status3 && theInfo->PressureLevelDataAvailable() && !theInfo->PressureParamIsRising() &&
+        pInd >= theInfo->SizeLevels() - 1)
+      status3 = false;
     if (!::ReadWindValues(theInfo,
                           status1,
                           status2,

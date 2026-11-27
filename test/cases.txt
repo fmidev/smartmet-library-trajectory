@@ -10,6 +10,8 @@ plume_xml | --lonlat 24.94,60.17 -t 200809091200 -H 6 -T 60 -P 850 -N 3 -D 25 -R
 plume_pressure_range_xml | --lonlat 24.94,60.17 -t 200809091200 -H 6 -T 60 -P 850 -N 3 --pressure-range 50 -f xml
 plume_interval_xml | --lonlat 24.94,60.17 -t 200809091200 -H 6 -T 60 -P 850 -N 2 -I 60 -f xml
 isentropic_top | --lonlat 24.94,60.17 -t 200809101200 -H 48 -T 60 -P 305 -i -f xml
+# A start exactly on the top level (300 hPa) ends at the top level
+start_on_top_level | --lonlat 24.94,60.17 -t 200809091200 -H 6 -T 60 -P 300 -f xml
 error_timestep_zero | --lonlat 24.94,60.17 -t 200809091200 -H 12 -T 0 -P 850 -f xml
 error_timestep_huge | --lonlat 24.94,60.17 -t 200809091200 -H 12 -T 1073741824 -P 850 -f xml
 # data/one_level_850.sqd: qdcrop -l 850 -p WindSpeedMS,WindDirection,VerticalVelocityMMS,GeopHeight -t 3,15 -d 4x4
