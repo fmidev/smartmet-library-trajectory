@@ -392,7 +392,7 @@ void NFmiTrajectorySystem::CalculateSingleTrajectory(
     NFmiLocation nextLoc;
     NFmiMetTime startTime(theTrajector.StartTime());
     NFmiMetTime currentTime(startTime);
-    currentTime.SetTimeStep(theTimeStepInMinutes);
+    currentTime.SetTimeStep(theTimeStepInMinutes, false);  // from the own start time
     NFmiMetTime endTime(startTime);
     endTime.ChangeByHours(forwardDir ? theTimeLengthInHours : -theTimeLengthInHours);
     double WS = kFloatMissing;
@@ -900,7 +900,7 @@ void NFmiTrajectorySystem::CalculateSingle3DTrajectory(
   }
   NFmiLocation nextLoc;
   NFmiMetTime currentTime(startTime);
-  currentTime.SetTimeStep(theTimeStepInMinutes);
+  currentTime.SetTimeStep(theTimeStepInMinutes, false);  // from the own start time
   NFmiMetTime endTime(startTime);
   endTime.ChangeByHours(forwardDir ? theTimeLengthInHours : -theTimeLengthInHours);
   double WS = kFloatMissing;

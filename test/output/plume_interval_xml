@@ -11,21 +11,20 @@
 </trajectory>
 <trajectory index="1" name="Plume 1">
 <point time="20080909T124000" lon="24.94" lat="60.17" pressure="850" height="1466.7"/>
-<point time="20080909T134000" lon="24.0752" lat="60.2988" pressure="852.2" height="1448.7"/>
-<point time="20080909T144000" lon="22.9414" lat="60.0558" pressure="846" height="1505.1"/>
-<point time="20080909T154000" lon="21.8487" lat="59.9263" pressure="833.1" height="1632.2"/>
-<point time="20080909T164000" lon="21.1135" lat="59.9322" pressure="826.8" height="1697.9"/>
-<point time="20080909T174000" lon="20.5084" lat="59.9955" pressure="822.7" height="1742.8"/>
-<point time="20080909T184000" lon="19.9216" lat="59.9531" pressure="818" height="1791.9"/>
+<point time="20080909T134000" lon="24.0749" lat="60.2991" pressure="853.1" height="1440"/>
+<point time="20080909T144000" lon="22.9381" lat="60.0635" pressure="847.6" height="1489.2"/>
+<point time="20080909T154000" lon="21.8376" lat="59.9325" pressure="834.1" height="1621.7"/>
+<point time="20080909T164000" lon="21.1045" lat="59.9325" pressure="827.5" height="1690.6"/>
+<point time="20080909T174000" lon="20.5017" lat="59.9905" pressure="824.1" height="1728.1"/>
+<point time="20080909T184000" lon="19.9216" lat="59.9467" pressure="819.9" height="1772.7"/>
 </trajectory>
 <trajectory index="2" name="Plume 2">
 <point time="20080909T121000" lon="24.94" lat="60.17" pressure="850" height="1465.8"/>
-<point time="20080909T131000" lon="24.2439" lat="60.0758" pressure="853.4" height="1430.7"/>
-<point time="20080909T141000" lon="23.179" lat="59.8647" pressure="852.6" height="1435.3"/>
-<point time="20080909T151000" lon="22.4448" lat="59.7325" pressure="837.4" height="1582.4"/>
-<point time="20080909T161000" lon="21.7552" lat="59.7428" pressure="824.3" height="1715.1"/>
-<point time="20080909T171000" lon="21.0685" lat="59.6325" pressure="818.4" height="1776.5"/>
-<point time="20080909T181000" lon="20.5501" lat="59.5295" pressure="815.8" height="1805.1"/>
-<point time="20080909T191000" lon="20.1634" lat="59.4714" pressure="813.9" height="1826.4"/>
+<point time="20080909T131000" lon="24.2442" lat="60.0757" pressure="853.1" height="1433.9"/>
+<point time="20080909T141000" lon="23.1779" lat="59.8643" pressure="851.8" height="1443.5"/>
+<point time="20080909T151000" lon="22.4459" lat="59.7328" pressure="836.6" height="1590.5"/>
+<point time="20080909T161000" lon="21.7556" lat="59.7413" pressure="823.9" height="1719.3"/>
+<point time="20080909T171000" lon="21.0667" lat="59.6313" pressure="818" height="1779.9"/>
+<point time="20080909T181000" lon="20.5458" lat="59.5301" pressure="815.1" height="1812.3"/>
 </trajectory>
 </trajectories>
