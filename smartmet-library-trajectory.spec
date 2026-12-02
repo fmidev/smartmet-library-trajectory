@@ -4,7 +4,7 @@
 %define DEVELNAME %{SPECNAME}-devel
 Summary: Trajectory calculation library
 Name: %{SPECNAME}
-Version: 26.11.13
+Version: 26.12.2
 Release: 1%{?dist}.fmi
 License: FMI
 Group: Development/Libraries
@@ -21,19 +21,19 @@ BuildRoot: %{_tmppath}/%{name}-%{version}-%{release}-buildroot-%(%{__id_u} -n)
 BuildRequires: rpm-build
 BuildRequires: gcc-c++
 BuildRequires: make
-BuildRequires: smartmet-library-newbase-devel >= 26.10.16
+BuildRequires: smartmet-library-newbase-devel >= 26.12.2
 BuildRequires: smartmet-library-gis-devel >= 26.10.16
-BuildRequires: smartmet-library-smarttools-devel >= 26.10.16
-BuildRequires: smartmet-library-locus-devel >= 26.10.16
-BuildRequires: smartmet-library-macgyver-devel >= 26.10.16
+BuildRequires: smartmet-library-smarttools-devel >= 26.12.2
+BuildRequires: smartmet-library-locus-devel >= 26.12.2
+BuildRequires: smartmet-library-macgyver-devel >= 26.12.2
 BuildRequires: %{smartmet_boost}-devel
 BuildRequires: ctpp2 >= 2.8.8
 Requires: gdal312
-Requires: smartmet-library-macgyver >= 26.10.17
+Requires: smartmet-library-macgyver >= 26.12.2
 Requires: smartmet-library-gis >= 26.10.17
-Requires: smartmet-library-locus >= 26.10.16
-Requires: smartmet-library-newbase >= 26.10.17
-Requires: smartmet-library-smarttools >= 26.10.17
+Requires: smartmet-library-locus >= 26.12.2
+Requires: smartmet-library-newbase >= 26.12.2
+Requires: smartmet-library-smarttools >= 26.12.2
 Requires: %{smartmet_boost}-filesystem
 Requires: %{smartmet_boost}-iostreams
 Requires: %{smartmet_boost}-locale
@@ -76,7 +76,7 @@ FMI Trajectory Calculation Tools
 %package -n %{DEVELNAME}
 Summary: Trajectory calculation library
 Group: Development/Libraries
-Requires: smartmet-library-locus >= 26.10.16
+Requires: smartmet-library-locus >= 26.12.2
 Requires: %{SPECNAME} = %{version}-%{release}
 Provides: %{DEVELNAME}
 Obsoletes: libsmartmet-trajectory-devel < 17.1.4
@@ -119,6 +119,16 @@ rm -rf $RPM_BUILD_ROOT
 %{_includedir}/smartmet/%{DIRNAME}
 
 %changelog
+* Wed Dec 2 2026 Mika Heiskanen <mika.heiskanen@fmi.fi> - 26.12.2-1.fmi
+- Fixed crashes when an isentropic trajectory leaves the top pressure level and when
+  printing a trajectory calculated from single level data
+- Trajectories stop at the top level of pressure level data, and single level data no
+  longer calculates one step too many
+- Random plume start pressures bounce back from 1000 hPa instead of being clipped
+- The time step is kept over midnight when it does not divide 24 hours
+- qdtrajectory rejects time steps outside 1-1440 minutes and sets the end time of a one
+  point trajectory
+
 * Fri Nov 13 2026 Mika Heiskanen <mika.heiskanen@fmi.fi> - 26.11.13-1.fmi
 - Include cleanup: headers include what they use and prefer forward declarations,
   unnecessary includes removed. No functional changes, but code using these headers may
