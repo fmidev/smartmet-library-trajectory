@@ -5,7 +5,7 @@
 Summary: Trajectory calculation library
 Name: %{SPECNAME}
 Version: 26.12.3
-Release: 1%{?dist}.fmi
+Release: 2%{?dist}.fmi
 License: FMI
 Group: Development/Libraries
 URL: https://github.com/fmidev/smartmet-library-trajectory
@@ -119,6 +119,12 @@ rm -rf $RPM_BUILD_ROOT
 %{_includedir}/smartmet/%{DIRNAME}
 
 %changelog
+* Thu Dec 3 2026 Mika Heiskanen <mika.heiskanen@fmi.fi> - 26.12.3-2.fmi
+- End the trajectory when the parcel leaves the vertical range of the data
+- Leave missing pressures and heights out of qdtrajectory output
+- Simulate each plume particle from its own start time
+- Report a start outside the data and missing parameters as errors in qdtrajectory
+
 * Thu Dec 3 2026 Mika Heiskanen <mika.heiskanen@fmi.fi> - 26.12.3-1.fmi
 - Repackaged due to the ABI change of the date library in macgyver
 
