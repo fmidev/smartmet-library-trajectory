@@ -78,6 +78,8 @@ Summary: Trajectory calculation library
 Group: Development/Libraries
 Requires: smartmet-library-locus >= 26.12.3
 Requires: %{SPECNAME} = %{version}-%{release}
+Requires: smartmet-library-newbase-devel
+Requires: smartmet-library-smarttools-devel
 Provides: %{DEVELNAME}
 Obsoletes: libsmartmet-trajectory-devel < 17.1.4
 Obsoletes: smartmet-trajectory
