@@ -6,7 +6,7 @@ Summary: Trajectory calculation library
 Name: %{SPECNAME}
 Version: 26.12.3
 Release: 2%{?dist}.fmi
-License: FMI
+License: MIT
 Group: Development/Libraries
 URL: https://github.com/fmidev/smartmet-library-trajectory
 Source0: %{SPECNAME}.tar.gz
